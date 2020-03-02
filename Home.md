@@ -3,6 +3,7 @@
 Rules are simple python classes with a single method, **apply**. Depending on the parent class, this method will be given a reference to a test suite object, a testcase object, or a keyword object. At the moment, rflint will only look for rules in the `rules` folder where rflint is installed. 
 
 **Usage**
+
 usage: python -m rflint [-h] [--error RULENAME] [--ignore RULENAME]
                         [--warning RULENAME] [--list] [--describe]
                         [--no-filenames] [--format FORMAT] [--version]
