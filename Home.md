@@ -1,8 +1,9 @@
-**rflint** is a simple static analysis tool for robotframework .txt, .tsv and .robot files in the plain text format (space separated, pipe-separated or tab-separated). It takes as input one or more files, and runs a set of rules against each file.
+## rflint 
+rflint is a simple static analysis tool for robotframework .txt, .tsv and .robot files in the plain text format (space separated, pipe-separated or tab-separated). It takes as input one or more files, and runs a set of rules against each file.
 
 Rules are simple python classes with a single method, **apply**. Depending on the parent class, this method will be given a reference to a test suite object, a testcase object, or a keyword object. At the moment, rflint will only look for rules in the `rules` folder where rflint is installed. 
 
-**Usage**
+## Usage
 
 usage: python -m rflint [-h] [--error RULENAME] [--ignore RULENAME]
                         [--warning RULENAME] [--list] [--describe]
@@ -15,26 +16,26 @@ positional arguments:
   file
 
 optional arguments:
-  -h, --help            show this help message and exit
-  --error RULENAME, -e RULENAME
+*   -h, --help            show this help message and exit
+*   --error RULENAME, -e RULENAME
                         Assign a severity of ERROR to the given RULENAME
-  --ignore RULENAME, -i RULENAME
+*   --ignore RULENAME, -i RULENAME
                         Ignore the given RULENAME
-  --warning RULENAME, -w RULENAME
+*   --warning RULENAME, -w RULENAME
                         Assign a severity of WARNING for the given RULENAME
-  --list, -l            show a list of known rules and exit
-  --describe, -d        describe the given rules
-  --no-filenames        suppress the printing of filenames
-  --format FORMAT, -f FORMAT
+*   --list, -l            show a list of known rules and exit
+*   --describe, -d        describe the given rules
+*   --no-filenames        suppress the printing of filenames
+*   --format FORMAT, -f FORMAT
                         Define the output format
-  --version             Display version number and exit
-  --verbose, -v         Give verbose output
-  --configure CONFIGURE, -c CONFIGURE
+*   --version             Display version number and exit
+*   --verbose, -v         Give verbose output
+*   --configure CONFIGURE, -c CONFIGURE
                         Configure a rule
-  --recursive, -r       Recursively scan subfolders in a directory
-  --rulefile RULEFILE, -R RULEFILE
+*   --recursive, -r       Recursively scan subfolders in a directory
+*   --rulefile RULEFILE, -R RULEFILE
                         import additional rules from the given RULEFILE
-  --argumentfile ARGUMENTFILE, -A ARGUMENTFILE
+*   --argumentfile ARGUMENTFILE, -A ARGUMENTFILE
                         read arguments from the given file
 
 You can use 'all' in place of RULENAME to refer to all rules.
